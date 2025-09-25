@@ -2,7 +2,9 @@
 
 int main() {
 
-    int a=12;
+    int a;
+    printf("ENter the number: ");
+    scanf("%d",&a);
     int b=13;
 
     int c;
